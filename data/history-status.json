@@ -1,1 +1,1 @@
-{"at":"2026-12-15T06:53:40.122Z","ok":false,"listHttp":400,"error":"Danh sách mã quá ít (0)"}
+{"at":"2026-12-16T04:29:08.805Z","ok":true,"mapping":{"date":"tradingDate","buyQ":"buyVol","sellQ":"sellVol","buyV":"buyVal","sellV":"sellVal"},"failed":0,"symbolsWithData":1516,"days":289,"firstDay":"2025-10-15","lastDay":"2026-12-15","newDays":257}
